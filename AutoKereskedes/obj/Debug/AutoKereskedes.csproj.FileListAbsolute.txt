@@ -1,0 +1,8 @@
+C:\Users\Kopasz.Bela\source\repos\AutoKereskedes\AutoKereskedes\bin\Debug\AutoKereskedes.exe.config
+C:\Users\Kopasz.Bela\source\repos\AutoKereskedes\AutoKereskedes\bin\Debug\AutoKereskedes.exe
+C:\Users\Kopasz.Bela\source\repos\AutoKereskedes\AutoKereskedes\bin\Debug\AutoKereskedes.pdb
+C:\Users\Kopasz.Bela\source\repos\AutoKereskedes\AutoKereskedes\obj\Debug\AutoKereskedes.csproj.AssemblyReference.cache
+C:\Users\Kopasz.Bela\source\repos\AutoKereskedes\AutoKereskedes\obj\Debug\AutoKereskedes.csproj.SuggestedBindingRedirects.cache
+C:\Users\Kopasz.Bela\source\repos\AutoKereskedes\AutoKereskedes\obj\Debug\AutoKereskedes.csproj.CoreCompileInputs.cache
+C:\Users\Kopasz.Bela\source\repos\AutoKereskedes\AutoKereskedes\obj\Debug\AutoKereskedes.exe
+C:\Users\Kopasz.Bela\source\repos\AutoKereskedes\AutoKereskedes\obj\Debug\AutoKereskedes.pdb
